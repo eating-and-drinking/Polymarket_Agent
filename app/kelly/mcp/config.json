@@ -1,0 +1,21 @@
+{
+  "mcp_servers": {
+    "code-review-graph": {
+      "command": "uvx",
+      "args": [
+        "code-review-graph"
+      ],
+      "enabled": false,
+      "notes": "Enable after the local MCP server command is installed and verified."
+    },
+    "filesystem-helper": {
+      "command": "python",
+      "args": [
+        "-m",
+        "some_mcp_server"
+      ],
+      "enabled": false,
+      "notes": "Example placeholder. Replace with your actual MCP server entry before enabling."
+    }
+  }
+}
